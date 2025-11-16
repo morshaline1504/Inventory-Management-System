@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="450" prefWidth="700" spacing="12"
+      style="-fx-background-color:#f7f9fb; -fx-padding:12;"
+      xmlns:fx="http://javafx.com/fxml/1"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      fx:controller="com.system.controller.SalesReportController">
+
+
+    <Button onAction="#goBack"
+            style="-fx-background-color:#e55353; -fx-text-fill:white; -fx-background-radius:6;"
+            text="Back" />
+
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label style="-fx-font-size:20px; -fx-font-weight:bold; -fx-text-fill:#2d6a4f;"
+               text="Sales Report" />
+
+        <Button onAction="#exportReport"
+                style="-fx-background-color:#52b788; -fx-text-fill:white; -fx-background-radius:6;"
+                text="Export Report" />
+    </HBox>
+
+
+    <TableView fx:id="salesTable" style="-fx-border-color:#d0d7de;" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="customerColumn" prefWidth="160.0" text="Customer Name" />
+            <TableColumn fx:id="productColumn" prefWidth="180.0" text="Product Name" />
+            <TableColumn fx:id="priceColumn" prefWidth="100.0" text="Price" />
+            <TableColumn fx:id="quantityColumn" prefWidth="100.0" text="Quantity" />
+            <TableColumn fx:id="totalColumn" prefWidth="120.0" text="Total" />
+        </columns>
+    </TableView>
+
+
+    <HBox alignment="CENTER_RIGHT" spacing="10">
+        <Label style="-fx-font-size:14px; -fx-text-fill:#333;"
+               text="Grand Total:" />
+        <Label fx:id="grandTotalLabel"
+               style="-fx-font-size:14px; -fx-font-weight:bold; -fx-text-fill:#2d6a4f;" />
+    </HBox>
+</VBox>

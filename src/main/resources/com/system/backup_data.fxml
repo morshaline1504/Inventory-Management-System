@@ -1,0 +1,32 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+
+<!--<?import javafx.scene.layout.VBox?>-->
+<!--<?import javafx.scene.control.TableColumn?>-->
+<!--<?import javafx.scene.layout.HBox?>-->
+<!--<?import javafx.scene.control.TableView?>-->
+<!--<?import javafx.scene.control.Button?>-->
+<!--<?import javafx.scene.control.TextField?>-->
+<!--<VBox xmlns="http://javafx.com/javafx"-->
+<!--      xmlns:fx="http://javafx.com/fxml"-->
+<!--      fx:controller="com.system.controller.BackupDataController"-->
+<!--      spacing="10" alignment="TOP_CENTER" prefWidth="800" prefHeight="500"-->
+<!--      style="-fx-padding: 15;">-->
+
+<!--    <HBox spacing="10">-->
+<!--        <TextField fx:id="dateSearchField" promptText="Enter date (dd/MM/yyyy)" />-->
+<!--        <Button text="Search" onAction="#searchByDate"/>-->
+<!--    </HBox>-->
+
+<!--    <TableView fx:id="table" prefHeight="450" prefWidth="780">-->
+<!--        <columns>-->
+<!--            <TableColumn fx:id="timeColumn" text="Time" prefWidth="150"/>-->
+<!--            <TableColumn fx:id="customerIdColumn" text="Customer ID" prefWidth="100"/>-->
+<!--            <TableColumn fx:id="customerNameColumn" text="Customer Name" prefWidth="150"/>-->
+<!--            <TableColumn fx:id="productIdColumn" text="Product ID" prefWidth="100"/>-->
+<!--            <TableColumn fx:id="productNameColumn" text="Product Name" prefWidth="150"/>-->
+<!--            <TableColumn fx:id="quantityColumn" text="Quantity" prefWidth="80"/>-->
+<!--            <TableColumn fx:id="priceColumn" text="Price" prefWidth="80"/>-->
+<!--        </columns>-->
+<!--    </TableView>-->
+
+<!--</VBox>-->

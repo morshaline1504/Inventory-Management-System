@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane style="-fx-background-color: #f9f9f9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.system.controller.EmployeeManagementController">  <!-- হালকা ধূসর ব্যাকগ্রাউন্ড -->
+
+    <children>
+
+
+        <Button onAction="#goBack" style="-fx-background-color: #d32f2f  ; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6;" text="Back" AnchorPane.leftAnchor="10" AnchorPane.topAnchor="10" />
+
+
+        <VBox spacing="10" style="-fx-padding: 20; -fx-background-color: white; -fx-border-color: #ddd; -fx-border-radius: 8; -fx-background-radius: 8;" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="50">
+
+            <Label style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #333;" text="Employee Management" />
+
+            <TextField fx:id="nameField" prefHeight="7.0" prefWidth="576.0" promptText="Name" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #999; -fx-padding: 6;" />
+
+            <TextField fx:id="phoneField" promptText="Phone" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #999; -fx-padding: 6;" />
+
+            <TextField fx:id="addressField" promptText="Address" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #999; -fx-padding: 6;" />
+
+
+            <Button onAction="#handleAddEmployee" style="-fx-background-color: #2da44e; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6;" text="Add Employee" />
+
+
+            <Button onAction="#handleDeleteEmployee" style="-fx-background-color:#2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6;" text="Delete Employee" />
+
+            <TableView fx:id="employeeTable" style="-fx-border-color: #ccc; -fx-border-radius: 6;">
+                <columns>
+                    <TableColumn fx:id="idColumn" prefWidth="80" text="ID" />
+                    <TableColumn fx:id="nameColumn" prefWidth="179.0" text="Name" />
+                    <TableColumn fx:id="phoneColumn" prefWidth="148.0" text="Phone" />
+                    <TableColumn fx:id="addressColumn" prefWidth="223.0" text="Address" />
+                </columns>
+            </TableView>
+
+        </VBox>
+
+    </children>
+</AnchorPane>

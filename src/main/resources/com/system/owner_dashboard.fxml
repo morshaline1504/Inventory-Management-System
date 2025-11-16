@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="500.0" style="-fx-background-color:Teal"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.system.controller.OwnerDashboardController">
+
+    <children>
+        <VBox layoutX="10.0" layoutY="10.0" prefHeight="580.0" prefWidth="480.0" spacing="12"
+              style="-fx-background-color:#F5F5DC; -fx-padding:15; -fx-background-radius:10; -fx-effect:dropshadow(three-pass-box,rgba(0,0,0,0.1),10,0,0,5);">
+
+            <Label text="OWNER DASHBOARD" style="-fx-font-size:28px;-fx-font-weight:bold;-fx-padding:4 0 12 0;-fx-text-fill:#264653;" alignment="CENTER"/>
+
+            <Button fx:id="productButton" onAction="#openProductView" prefHeight="50.0" prefWidth="441.0"
+                    style="-fx-background-color:#4CAF50; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6;"
+                    text="Manage Products" />
+            <Button fx:id="customerButton" onAction="#openCustomerView" prefHeight="50.0" prefWidth="441.0"
+                    style="-fx-background-color:#673AB7; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6;"
+                    text="Manage Customers" />
+            <Button fx:id="orderButton" onAction="#openOrderView" prefHeight="50.0" prefWidth="441.0"
+                    style="-fx-background-color:#1976d2; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6;"
+                    text="Order List" />
+            <Button fx:id="employeeButton" onAction="#openEmployeeView" prefHeight="50.0" prefWidth="441.0"
+                    style="-fx-background-color:#e55353; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6;"
+                    text="Employee Management" />
+            <Button fx:id="salesReportButton" onAction="#openSalesReportView" prefHeight="50.0" prefWidth="441.0"
+                    style="-fx-background-color:#2d6a4f; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6;"
+                    text="Sales Report" />
+
+            <HBox spacing="8" alignment="CENTER_LEFT" style="-fx-padding:10 0 0 0;">
+                <Label text="Backup Management:" style="-fx-font-weight:bold;"/>
+                <Button text="Prompt for Backup" onAction="#promptBackupYN" style="-fx-background-color:#000000; -fx-text-fill:white;"/>
+                <Button text="Open Backup Folder" onAction="#openBackupFolder"
+                        style="-fx-background-color:#000000; -fx-text-fill:white;"/>
+            </HBox>
+
+            <TextArea fx:id="backupTextArea" editable="false" prefHeight="120.0" prefWidth="441.0"
+                      style="-fx-background-radius:6; -fx-border-radius:6; -fx-border-color:#d0d7de;"/>
+
+            <Button text="Logout" onAction="#handleLogoutButton"
+                    style="-fx-background-color:#ff5252; -fx-text-fill:white; -fx-background-radius:6; -fx-font-weight:bold;" />
+        </VBox>
+    </children>
+</AnchorPane>

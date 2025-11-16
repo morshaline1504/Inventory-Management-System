@@ -1,0 +1,4 @@
+CustomerID,CustomerName,ProductID,ProductName,Quantity,Price,OrderDate
+1,morshaline,10,orange,2,80.0,2025-08-14 14:12:53
+1,morshaline,9,banana,2,50.0,2025-08-14 14:13:02
+2,turya,9,banana,2,50.0,2025-08-14 14:13:11

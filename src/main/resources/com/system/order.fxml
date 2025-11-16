@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.system.controller.OrderController">
+
+    <Button onAction="#goBack" style="-fx-background-color:#e55353; -fx-text-fill:white;" text="Back" AnchorPane.leftAnchor="10" AnchorPane.topAnchor="10" />
+
+    <VBox prefHeight="600" prefWidth="800" spacing="10" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="50">
+
+        <padding>
+            <Insets bottom="10" left="10" right="10" top="10" />
+        </padding>
+
+
+        <Label style="-fx-font-size:18px; -fx-font-weight:bold;" text="Order Management &amp; Sales Creation" />
+
+
+        <VBox fx:id="formBox" prefHeight="200.0" prefWidth="743.0" spacing="10" style="-fx-border-color:#ccc; -fx-border-width:1; -fx-padding:10;">
+
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label minWidth="80" text="Customer:" />
+                <ComboBox fx:id="customerCombo" prefWidth="200" />
+                <Button fx:id="nextCustomerButton" onAction="#handleNextCustomer" style="-fx-background-color:#673AB7; -fx-text-fill:white;" text="Next Customer" />
+            </HBox>
+
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label minWidth="80" text="Product:" />
+                <ComboBox fx:id="productCombo" prefWidth="250" />
+                <Label text="Quantity:" />
+                <TextField fx:id="quantityField" prefWidth="80" />
+                <Button fx:id="addItemButton" style="-fx-background-color:#2196F3; -fx-text-fill:white;" text="Add Item" />
+            </HBox>
+
+
+            <VBox prefHeight="80.0" prefWidth="758.0" spacing="5">
+                <ListView fx:id="orderItemsList" prefHeight="100" />
+                <Label fx:id="totalLabel" style="-fx-font-weight:bold;" text="Total: $0.00" />
+            </VBox>
+
+
+            <HBox alignment="CENTER_RIGHT" spacing="10">
+                <Button fx:id="createOrderButton" onAction="#handleCreateSale" style="-fx-background-color:#4CAF50; -fx-text-fill:white;" text="Create Order" />
+                <Button fx:id="saveDraftButton" onAction="#handleSaveDraft" style="-fx-background-color:#FFC107; -fx-text-fill:black;" text="Save Draft" />
+                <Button fx:id="finalizeDraftButton" onAction="#finalizeDraft" style="-fx-background-color:#1976D2; -fx-text-fill:white;" text="Finalize Draft" />
+                <Button fx:id="deleteOrderButton" onAction="#handleDeleteOrder" style="-fx-background-color:#d32f2f; -fx-text-fill:white;" text="Delete Order" />
+<!--                <Button fx:id="backupDatabaseButton"-->
+<!--                        onAction="#backupDatabase"-->
+<!--                        style="-fx-background-color:#009688; -fx-text-fill:white;"-->
+<!--                        text="Backup DB"/>-->
+            </HBox>
+        </VBox>
+
+        <VBox spacing="10" VBox.vgrow="ALWAYS">
+            <Label style="-fx-font-size:14px; -fx-font-weight:bold;" text="Recent Orders" />
+
+            <TableView fx:id="orderTable" prefWidth="710.0" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="orderIdColumn" prefWidth="60.0" text="Order ID" />
+
+                    <TableColumn fx:id="customerNameColumn" prefWidth="200.0" text="Customer Name" />
+                    <TableColumn fx:id="productNameColumn" prefWidth="220.0" text="Product Name" />
+                    <TableColumn fx:id="orderDateColumn" prefWidth="168.0" text="Order Date" />
+                    <TableColumn fx:id="totalAmountColumn" prefWidth="131.0" text="Total Amount" />
+                </columns>
+            </TableView>
+
+            <Label fx:id="grandTotalLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Grand Total: $0.00" />
+        </VBox>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400" prefWidth="500" style="-fx-background-color:#f7f9fb;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.system.controller.LoginController">
+
+    <children>
+        <VBox alignment="CENTER" spacing="12" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+
+            <Label style="-fx-font-size:24px; -fx-font-weight:bold; -fx-text-fill:#2d6a4f;" text="WELCOME" />
+
+
+            <TextField fx:id="usernameField" prefHeight="28.0" prefWidth="462.0" promptText="Username" style="-fx-background-radius:6; -fx-border-radius:6;                               -fx-border-color:#d0d7de;" />
+
+
+            <PasswordField fx:id="passwordField" prefWidth="280" promptText="Password" style="-fx-background-radius:6; -fx-border-radius:6;                                   -fx-border-color:#d0d7de;" />
+
+
+            <Button onAction="#handleLoginOwner" prefWidth="120" style="-fx-background-color:#2da44e; -fx-text-fill:white;                            -fx-background-radius:6;" text="Login as Owner" />
+
+            <Button onAction="#handleLoginEmployee" prefWidth="120" style="-fx-background-color:#2da44e; -fx-text-fill:white;                            -fx-background-radius:6;" text="Login as Employee" />
+
+
+            <Label fx:id="errorLabel" style="-fx-font-size:12px;" textFill="#e55353" />
+        </VBox>
+    </children>
+</AnchorPane>

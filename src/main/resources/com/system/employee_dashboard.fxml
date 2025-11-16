@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="500.0" style="-fx-background-color:Teal"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.system.controller.EmployeeDashboardController">
+
+    <children>
+        <VBox layoutX="10.0" layoutY="10.0" prefHeight="380.0" prefWidth="480.0" spacing="15"
+              style="-fx-background-color: #F5F5DC; -fx-padding:24; -fx-background-radius:10; -fx-effect:dropshadow(three-pass-box,rgba(0,0,0,0.08),8,0,0,3);">
+
+            <Label text="EMPLOYEE DASHBOARD" style="-fx-font-size:24px;-fx-font-weight:bold;-fx-padding:0 0 10 0; -fx-text-fill:#15616d;" alignment="CENTER"/>
+            <Button fx:id="productButton" onAction="#openProductView" prefHeight="48.0" prefWidth="441.0"
+                    style="-fx-background-color:#673AB7; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:7;"
+                    text="Product List" />
+            <Button fx:id="customerButton" onAction="#openCustomerView" prefHeight="48.0" prefWidth="441.0"
+                    style="-fx-background-color:#4CAF50; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:7;"
+                    text="Customers" />
+            <Button fx:id="orderButton" onAction="#openOrderView" prefHeight="48.0" prefWidth="441.0"
+                    style="-fx-background-color:#1976d2; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:7;"
+                    text="Orders" />
+            <Button fx:id="logoutButton" onAction="#handleLogout"
+                    style="-fx-background-color:#ef233c; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:7;" text="Logout" />
+        </VBox>
+    </children>
+</AnchorPane>

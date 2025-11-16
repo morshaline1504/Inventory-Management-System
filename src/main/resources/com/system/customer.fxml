@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="753.0" prefWidth="680.0" style="-fx-background-color: #f4f6f8;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.system.controller.CustomerController">
+
+    <Button onAction="#goBack" prefHeight="26.0" prefWidth="49.0" style="-fx-background-color: #e55353; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6;" text="Back" AnchorPane.leftAnchor="10" AnchorPane.topAnchor="10" />
+
+    <VBox spacing="10" style="-fx-padding: 20;" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="50">
+
+        <Label style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Customer List" />
+
+        <VBox fx:id="formBox" spacing="8" style="-fx-background-color: white; -fx-border-color: #d0d7de; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 15;">
+
+            <TextField fx:id="nameField" prefHeight="31.0" prefWidth="545.0" promptText="Customer Name" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #aab2bd; -fx-padding: 8;" />
+
+            <TextField fx:id="phoneField" promptText="Phone" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #aab2bd; -fx-padding: 8;" />
+
+            <TextField fx:id="emailField" promptText="Email" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #aab2bd; -fx-padding: 8;" />
+
+            <Button onAction="#handleAddCustomer" style="-fx-background-color: #2da44e; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-padding: 8 15;" text="Add Customer" />
+            <Button onAction="#handleDeleteCustomer" style="-fx-background-color:#d32f2f; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:6; -fx-padding: 8 15;" text="Delete Customer" />
+        </VBox>
+
+        <TableView fx:id="customerTable" style="-fx-border-color: #d0d7de; -fx-border-radius: 6;" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="idColumn" prefWidth="65.0" text="ID" />
+                <TableColumn fx:id="nameColumn" prefWidth="179.0" text="Name" />
+                <TableColumn fx:id="phoneColumn" prefWidth="140.0" text="Phone" />
+                <TableColumn fx:id="emailColumn" prefWidth="254.0" text="Email" />
+            </columns>
+        </TableView>
+
+
+    </VBox>
+</AnchorPane>
