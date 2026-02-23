@@ -1,5 +1,8 @@
-IMS – Project Management Desktop App
-Inventra is a desktop-based Product & Inventory Management application designed to simplify product tracking, inventory control, and sales operations for businesses. Built with Java and powered by SQLite, Inventra provides a modular, scalable, and user-friendly solution for efficient product management.
+                           IMS – Project Management Desktop App
+
+
+
+IMS is a desktop-based Product & Inventory Management application designed to simplify product tracking, inventory control, and sales operations for businesses. Built with Java and powered by SQLite, Inventra provides a modular, scalable, and user-friendly solution for efficient product management.
 
 Features
 Product Management: Add, update, and view products with detailed information.
